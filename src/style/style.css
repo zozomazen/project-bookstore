@@ -1,0 +1,28 @@
+.center-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1.5rem;
+}
+
+.center-links .nav-link {
+  color: #08121b;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.center-links .nav-link:hover {
+  color: #f39c12;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #08121b;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
